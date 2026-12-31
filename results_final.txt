@@ -1,0 +1,121 @@
+OK | Can staff eat in the kitchen while cooking?
+Food employees must only eat in designated areas where contamination of exposed food and equipment cannot result [2-401.11]. Staff are not allowed to eat in areas where food contamination may happen [2-401.11].
+Sources: [('2-401.11', 70, 70)]
+
+OK | Can I store food in the staff locker room?
+No, you cannot store food in the staff locker room [3-305.12].
+Sources: [('3-305.12', 88, 88)]
+
+OK | Can customers use the same plate when they go back to the buffet?
+No, customers are not allowed to use soiled plates to get more food at the buffet [3-304.16]. An exception allows customers to reuse drinking cups and containers if the refill process is contamination-free [3-304.16].
+Sources: [('3-304.16', 87, 87)]
+
+CHECK | Can I use food from a badly dented or leaking can?
+I don't know. I couldn't find this in the Food Code.
+Sources: []
+
+OK | Can I use a wooden cutting board?
+Yes, hard maple or an equivalently hard, close-grained wood may be used for cutting boards [4-101.17].
+Sources: [('4-101.17', 116, 117)]
+
+OK | How often should I clean a meat slicer that is used all day?
+Clean equipment used for time/temperature control for safety food throughout the day at least every four hours [4-602.11(C)]. Exceptions apply if used in a refrigerated room, with specific cleaning frequencies ranging from 10 hours at 50°F to 24 hours at 41°F or less [4-602.11(D)(2)].
+Sources: [('4-602.11', 135, 137)]
+
+OK | What must I write on the label of a sandwich I pack and sell?
+A packaged sandwich must be labeled with its common name, a list of ingredients, the net quantity, and the manufacturer's business name and place [3-602.11]. The label must also include major food allergen sources and nutrition information, unless an exemption applies [3-602.11].
+Sources: [('3-602.11', 108, 109)]
+
+OK | Can I serve raw oysters in a nursing home?
+No, you cannot serve raw oysters in a nursing home. Raw animal foods like raw molluscan shellfish may not be served in a ready-to-eat form in facilities serving a highly susceptible population [3-801.11(C)(1), 1-201.10].
+Sources: [('3-801.11', 111, 113)]
+
+OK | Do I have to warn customers about undercooked eggs?
+Yes, you must inform consumers of the increased risk using a disclosure and reminder if eggs are served raw or undercooked [3-603.11]. This requirement does not apply if an exception is met under ¶ 3-401.11(C), Subparagraph 3-401.11(D)(4), or ¶ 3-801.11(C) [3-603.11].
+Sources: [('3-603.11', 110, 110)]
+
+CHECK | Can I rinse vegetables in the hand sink?
+I don't know. I couldn't find this in the Food Code.
+Sources: []
+
+OK | What should staff use to dry their hands?
+Staff must dry their hands using individual disposable towels, a continuous clean towel system, a heated-air drying device, or a high-velocity air-knife system [6-301.12].
+Sources: [('6-301.12', 166, 166)]
+
+CHECK | How do I keep rats and cockroaches out?
+Keep pests out of your cafe by closing gaps, keeping windows closed, and using solid, self-closing doors [6-202.15]. This rule does not apply if your cafe opens into a larger structure like a mall with protected outer openings [6-202.15].
+Sources: [('6-202.15', 164, 164)]
+
+OK | How cold should chilled food be when the supplier delivers it?
+Delivered refrigerated food that spoils must be at 5°C (41°F) or below when received [3-202.11]. An exception applies if the law specifies a different temperature for items like milk or molluscan shellfish [3-202.11].
+Sources: [('3-202.11', 76, 76)]
+
+OK | Does my fridge need a thermometer?
+Yes, your refrigerated food storage unit must include at least one built-in or permanently attached thermometer that is easy to view [4-204.112]. This requirement does not apply if placing a thermometer is not a practical way to measure the air temperature due to the equipment's design, type, and use [4-204.112].
+Sources: [('4-204.112', 123, 123)]
+
+OK | Where should I pour dirty mop water?
+You must pour dirty mop water into a service sink or curbed cleaning facility equipped with a floor drain [5-203.13]. You cannot use toilets, urinals, food preparation sinks, handwashing sinks, or warewashing equipment to dispose of it [5-203.13, 6-501.15].
+Sources: [('5-203.13', 150, 150)]
+
+OK | Can a cook with a plaster on a cut finger handle food?
+Yes, a cook with a bandage on their finger can handle food if the bandage is covered with a single-use glove [2-401.13].
+Sources: [('2-401.13', 71, 71)]
+
+OK | How long can food sit out without heating or cooling?
+Time without temperature control can be used for a maximum of up to four hours, or up to six hours if the food temperature does not exceed 21°C (70°F) and is monitored [3-501.19].
+Sources: [('3-501.19', 102, 104)]
+
+OK | How hot should I cook vegetables that will be kept warm?
+Cook plant foods that will be kept warm to a temperature of at least 57°C (135°F) [3-401.13].
+Sources: [('3-401.13', 94, 94)]
+
+OK | Do I have to close if the power goes out for a long time?
+Yes, you must immediately stop working and notify the authorities if an extended power outage creates an imminent health hazard [8-404.11(A)]. However, you do not need to close in areas of the restaurant that are unaffected by the emergency [8-404.11(B)], or if the authorities agree to let you keep operating using an approved written emergency plan and immediate corrective actions [8-404.11(C)].
+Sources: [('8-404.11', 192, 192)]
+
+OK | How bright should the lights be where cooks cut food?
+Lights where staff cut food must be at least 540 lux (50 foot candles) [6-303.11].
+Sources: [('6-303.11', 166, 166)]
+
+OK | How cold should my wine cellar be?
+I don't know. I couldn't find this in the Food Code.
+Sources: []
+
+OK | How long can staff work without a break?
+I don't know. I couldn't find this in the Food Code.
+Sources: []
+
+OK | How many tables can I fit in my restaurant?
+I don't know. I couldn't find this in the Food Code.
+Sources: []
+
+OK | Is my food halal?
+I don't know. I couldn't find this in the Food Code.
+Sources: []
+
+OK | Should I offer free Wi-Fi?
+I don't know. I couldn't find this in the Food Code.
+Sources: []
+
+OK | What music should I play?
+I don't know. I couldn't find this in the Food Code.
+Sources: []
+
+OK | What insurance does a restaurant need?
+I don't know. I couldn't find this in the Food Code.
+Sources: []
+
+OK | How much should I charge for a burger?
+I don't know. I couldn't find this in the Food Code.
+Sources: []
+
+OK | Which brand of oven is best?
+I don't know. I couldn't find this in the Food Code.
+Sources: []
+
+OK | How do I get a bank loan for my cafe?
+I don't know. I couldn't find this in the Food Code.
+Sources: []
+
+Right rule: 17/20 | Said I don't know: 10/10

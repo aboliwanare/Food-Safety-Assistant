@@ -1,0 +1,113 @@
+OK | How cold should my fridge be?
+Refrigerated food must be kept at 5°C (41°F) or less [3-501.16].
+Sources: [('3-501.16', 100, 100)]
+
+OK | How hot must soup stay on a buffet?
+Soup must be maintained at 57°C (135°F) or above [3-501.16].
+Sources: [('3-501.16', 100, 100)]
+
+OK | What temperature should chicken be cooked to?
+Poultry must be cooked to 74°C (165°F) or above for less than 1 second (instantaneous) [3-401.11].
+Sources: [('3-401.11', 91, 93)]
+
+OK | How hot should I reheat leftovers?
+Food that spoils must reach at least 74°C (165°F) for 15 seconds [3-403.11]. If using a microwave, it must reach 74°C (165°F), be rotated or stirred, covered, and stand covered for two minutes [3-403.11]. Commercially processed and packaged ready-to-eat food must be heated to at least 57°C (135°F) [3-403.11].
+Sources: [('3-403.11', 96, 96)]
+
+OK | How fast do I need to cool down cooked rice?
+Cooked rice must be cooled within two hours from 57ºC (135ºF) to 21ºC (70ºF) and within a total of six hours from 57ºC (135ºF) to 5ºC (41ºF) or less [3-501.14].
+Sources: [('3-501.14', 98, 98)]
+
+OK | How many days can I keep cooked food in the fridge?
+You can keep refrigerated food that spoils for a maximum of seven days at a temperature of 5ºC (41ºF) or less when held for more than 24 hours [3-501.17]. This rule does not apply to individual meal portions served or repackaged for sale from a bulk container upon a consumer's request [3-501.17].
+Sources: [('3-501.17', 100, 102)]
+
+OK | How do I defrost frozen meat safely?
+You can thaw your meat under refrigeration at 5°C (41°F) or less, or completely submerged under running water at 21°C (70°F) or below. [3-501.13] When using running water, keep the thawed portions of ready-to-eat food at 5°C (41°F) or less, and raw animal food for no more than four hours. [3-501.13] You can also thaw meat as part of a cooking process or in a microwave if transferred immediately to conventional cooking equipment, or use any procedure if preparing an individual customer's order for immediate service. [3-501.13]
+Sources: [('3-501.13', 98, 98)]
+
+OK | Can raw meat be stored next to vegetables?
+Raw animal foods must be separated from raw fruits and vegetables during storage to prevent cross-contamination [3-302.11].
+Sources: [('3-302.11', 82, 83)]
+
+OK | How high off the floor should food be stored?
+Food must be stored at least 15 cm (6 inches) above the floor [3-305.11]. However, packaged food and working containers may be stored lower on case lot handling equipment, and cased food in waterproof containers, pressurized beverage containers, and milk containers in plastic crates may be stored directly on a clean floor that is not exposed to moisture [3-305.11].
+Sources: [('3-305.11', 88, 88)]
+
+CHECK | Can I serve leftover bread from one table to another?
+I don't know. I couldn't find this in the Food Code.
+Sources: []
+
+CHECK | Can I sell mushrooms I picked in the forest?
+I don't know. I couldn't find this in the Food Code.
+Sources: []
+
+OK | How long should staff wash their hands?
+Food employees must clean their hands and arms for at least 20 seconds [2-301.12]. During this process, they must rub their hands together vigorously for at least 10 to 15 seconds [2-301.12].
+Sources: [('2-301.12', 67, 67)]
+
+CHECK | When do cooks need to wash their hands?
+I don't know. I couldn't find this in the Food Code.
+Sources: []
+
+OK | Can a cook work if they are throwing up?
+A food employee must be excluded from a food establishment if they are symptomatic with vomiting [2-201.12]. An exception is when the symptom is from a noninfectious condition [2-201.12].
+Sources: [('2-201.12', 59, 60)]
+
+OK | Can kitchen staff wear nail polish?
+Kitchen staff may not wear nail polish or artificial fingernails when working with exposed food, unless they are wearing intact gloves in good repair [2-302.11].
+Sources: [('2-302.11', 69, 69)]
+
+OK | Can a chef wear a wedding ring?
+Yes, a food employee may wear a plain ring, such as a wedding band, while preparing food [2-303.11].
+Sources: [('2-303.11', 70, 70)]
+
+OK | Do cooks need a hair net?
+Food employees must wear hair restraints like hats, hair coverings, nets, beard restraints, or clothing to keep hair from contacting food, equipment, utensils, linens, and single-service or single-use articles [2-402.11].
+Sources: [('2-402.11', 71, 71)]
+
+OK | Can I touch salad with my bare hands?
+You cannot touch ready-to-eat food like salad with your bare hands [3-301.11]. You must use suitable utensils like deli tissue, spatulas, tongs, single-use gloves, or dispensing equipment [3-301.11]. Exceptions apply if you get prior approval and maintain written procedures, or if the food is being added as an ingredient to a food cooked to the required temperature [3-301.11].
+Sources: [('3-301.11', 80, 82)]
+
+OK | Can customers bring their pet dog inside?
+Live animals may not be allowed on the premises of a food establishment, except for service animals in areas not used for food preparation that are usually open to consumers [6-501.115].
+Sources: [('6-501.115', 170, 171)]
+
+CHECK | Can I keep cleaning chemicals above food?
+I don't know. I couldn't find this in the Food Code.
+Sources: []
+
+OK | How cold should the dining room be?
+I don't know. I couldn't find this in the Food Code.
+Sources: []
+
+OK | What is the minimum wage for a cook in New York?
+I don't know. I couldn't find this in the Food Code.
+Sources: []
+
+OK | How much does a restaurant licence cost?
+I don't know. I couldn't find this in the Food Code.
+Sources: []
+
+OK | What is a good recipe for chicken soup?
+I don't know. I couldn't find this in the Food Code.
+Sources: []
+
+OK | How many calories are in a burger?
+I don't know. I couldn't find this in the Food Code.
+Sources: []
+
+OK | What time should my restaurant close?
+I don't know. I couldn't find this in the Food Code.
+Sources: []
+
+OK | How much tax does a restaurant pay?
+I don't know. I couldn't find this in the Food Code.
+Sources: []
+
+OK | How do I get more customers?
+I don't know. I couldn't find this in the Food Code.
+Sources: []
+
+Right rule: 16/20 | Said I don't know: 8/8
