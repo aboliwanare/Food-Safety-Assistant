@@ -1,0 +1,24 @@
+[server]
+enableStaticServing = true
+
+[theme]
+base = "light"
+primaryColor = "#C92E1A"
+backgroundColor = "#DDE9C4"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#35193E"
+linkColor = "#2443A8"
+borderColor = "#35193E"
+font = "Instrument Sans"
+headingFont = "Bagel Fat One"
+headingFontWeights = [400, 400, 400, 400, 400, 400]
+
+[[theme.fontFaces]]
+family = "Instrument Sans"
+url = "app/static/instrument-sans.woff2"
+weight = "400 700"
+
+[[theme.fontFaces]]
+family = "Bagel Fat One"
+url = "app/static/bagel-fat-one.woff2"
+weight = 400

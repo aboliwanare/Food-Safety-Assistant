@@ -1,0 +1,43 @@
+/* Paper-cut kitchen: flat colour, slightly uneven edges, one order ticket */
+header[data-testid="stHeader"] { background: transparent; }
+[data-testid="stMainBlockContainer"] { padding-top: 3.25rem; max-width: 50rem; }
+h1 { font-size: clamp(2.6rem, 8vw, 4.4rem) !important; line-height: 0.98 !important; letter-spacing: -0.01em; padding: 0 0 1.1rem !important; }
+[data-testid="stCaptionContainer"] p { color: #35193e; }
+[data-testid="stCaptionContainer"] { opacity: 0.85; }
+
+/* example questions: plain paper slips */
+.st-key-examples button {
+  background: #ffffff; border: 0; border-radius: 0; min-height: 3.2rem;
+  clip-path: polygon(0 4%, 99.4% 0, 100% 96%, 0.8% 100%);
+}
+.st-key-examples button:hover { background: #ffcb2e; color: #35193e; }
+.st-key-examples button:focus-visible { outline: 3px solid #2a4fc1; outline-offset: -5px; }
+.st-key-examples button p { font-weight: 600; }
+
+/* question box */
+[data-testid="stForm"] { border: 0; padding: 0; }
+[data-testid="stTextInputRootElement"] { border: 2px solid #35193e; border-radius: 0; min-height: 3.2rem; }
+[data-testid="stTextInputRootElement"] input { font-size: 1.1rem; }
+[data-testid="stFormSubmitButton"] button { border-radius: 0; min-height: 3rem; padding-inline: 1.8rem; }
+[data-testid="stFormSubmitButton"] button p { font-weight: 700; font-size: 1.05rem; }
+
+/* the answer: an order ticket clipped to the kitchen rail */
+.rail { height: 18px; background: #35193e; margin-top: 1rem; }
+.ticket {
+  background: #ffffff; margin: 0 1.25rem; padding: 1.6rem 1.75rem 2.4rem;
+  --z: 14px;
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--z)), 95% 100%, 90% calc(100% - var(--z)), 85% 100%, 80% calc(100% - var(--z)), 75% 100%, 70% calc(100% - var(--z)), 65% 100%, 60% calc(100% - var(--z)), 55% 100%, 50% calc(100% - var(--z)), 45% 100%, 40% calc(100% - var(--z)), 35% 100%, 30% calc(100% - var(--z)), 25% 100%, 20% calc(100% - var(--z)), 15% 100%, 10% calc(100% - var(--z)), 5% 100%, 0 calc(100% - var(--z)));
+  animation: print 0.45s ease-out;
+}
+.ticket h2 { font-family: "Bagel Fat One", sans-serif; font-weight: 400; font-size: 1.55rem; line-height: 1.15; margin: 0 0 0.9rem; padding: 0 0 0.9rem; border-bottom: 2px dashed #35193e; }
+.ticket p { font-size: 1.15rem; line-height: 1.6; margin: 0; max-width: 62ch; }
+.ticket mark { background: #ffcb2e; color: #35193e; padding: 0.05em 0.35em; font-weight: 600; white-space: nowrap; }
+.ticket.unknown { background: #ffcb2e; }
+@keyframes print { from { transform: translateY(-1.5rem); } to { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .ticket { animation: none; } }
+@media (max-width: 640px) { .ticket { margin: 0 0.5rem; padding: 1.25rem 1.1rem 2.1rem; } }
+
+/* sources */
+[data-testid="stExpander"] details { border: 0; border-radius: 0; background: #ffffff; }
+[data-testid="stExpander"] summary { border-radius: 0; }
+[data-testid="stExpander"] summary p { font-weight: 600; }

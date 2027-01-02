@@ -1,0 +1,6 @@
+streamlit>=1.50
+fastembed>=0.5
+numpy
+google-genai>=3.0
+python-dotenv
+pypdf
